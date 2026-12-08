@@ -1,0 +1,12 @@
+function gameshow:podiums/podium_1
+function gameshow:podiums/podium_2
+function gameshow:podiums/podium_3
+function gameshow:podiums/podium_4
+function gameshow:podiums/podium_5
+function gameshow:podiums/podium_6
+function gameshow:podiums/podium_7
+function gameshow:podiums/podium_8
+function gameshow:podiums/podium_9
+function gameshow:podiums/podium_10
+function gameshow:podiums/podium_11
+function gameshow:podiums/podium_12

@@ -1,0 +1,2 @@
+summon minecraft:item_display 7.5 86.5 24.5 {item: {components: {"minecraft:custom_model_data": {strings: ["gravestone_1"]}}, count: 1, id: "minecraft:echo_shard"},Tags:[podium_1],Rotation:[120f,0]}
+rotate @e[tag=podium_1,limit=1] facing -3.5 86.50 17.5
