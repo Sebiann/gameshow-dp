@@ -1,3 +1,4 @@
+function gameshow:kill_all_podiums
 function gameshow:podiums/podium_1
 function gameshow:podiums/podium_2
 function gameshow:podiums/podium_3
