@@ -1,2 +1,2 @@
-kill @e[tag=podium_5]
+kill @e[tag=grave_5]
 function gameshow:graves/grave_5

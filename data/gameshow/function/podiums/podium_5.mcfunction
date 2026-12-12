@@ -1,1 +1,4 @@
-summon minecraft:item_display -14.5 87.5 24.5 {item: {components: {"minecraft:custom_model_data": {strings: ["podium"]}}, count: 1, id: "minecraft:echo_shard"},Tags:[podium_5],Rotation:[90f,0]}
+setblock -15 87 24 minecraft:barrel[facing=down]
+setblock -15 87 23 minecraft:spruce_shelf[facing=north]
+setblock -15 87 25 minecraft:spruce_shelf[facing=south]
+setblock -14 87 24 minecraft:spruce_shelf[facing=east]

@@ -1,12 +1,49 @@
-kill @e[tag=podium_1]
-kill @e[tag=podium_2]
-kill @e[tag=podium_3]
-kill @e[tag=podium_4]
-kill @e[tag=podium_5]
-kill @e[tag=podium_6]
-kill @e[tag=podium_7]
-kill @e[tag=podium_8]
-kill @e[tag=podium_9]
-kill @e[tag=podium_10]
-kill @e[tag=podium_11]
-kill @e[tag=podium_12]
+kill @e[tag=graves]
+setblock 7 87 24 minecraft:air
+setblock 7 87 23 minecraft:air
+setblock 6 87 24 minecraft:air
+setblock 7 87 25 minecraft:air
+setblock 3 87 28 minecraft:air
+setblock 3 87 27 minecraft:air
+setblock 2 87 28 minecraft:air
+setblock 4 87 28 minecraft:air
+setblock -4 87 30 minecraft:air
+setblock -4 87 29 minecraft:air
+setblock -5 87 30 minecraft:air
+setblock -3 87 30 minecraft:air
+setblock -11 87 28 minecraft:air
+setblock -11 87 27 minecraft:air
+setblock -12 87 28 minecraft:air
+setblock -10 87 28 minecraft:air
+setblock -15 87 24 minecraft:air
+setblock -15 87 23 minecraft:air
+setblock -15 87 25 minecraft:air
+setblock -14 87 24 minecraft:air
+setblock -17 87 17 minecraft:air
+setblock -17 87 16 minecraft:air
+setblock -17 87 18 minecraft:air
+setblock -16 87 17 minecraft:air
+setblock -15 87 10 minecraft:air
+setblock -15 87 9 minecraft:air
+setblock -15 87 11 minecraft:air
+setblock -14 87 10 minecraft:air
+setblock -11 87 6 minecraft:air
+setblock -12 87 6 minecraft:air
+setblock -11 87 7 minecraft:air
+setblock -10 87 6 minecraft:air
+setblock -4 87 4 minecraft:air
+setblock -5 87 4 minecraft:air
+setblock -4 87 5 minecraft:air
+setblock -3 87 4 minecraft:air
+setblock 3 87 6 minecraft:air
+setblock 2 87 6 minecraft:air
+setblock 3 87 7 minecraft:air
+setblock 4 87 6 minecraft:air
+setblock 7 87 10 minecraft:air
+setblock 7 87 9 minecraft:air
+setblock 6 87 10 minecraft:air
+setblock 7 87 11 minecraft:air
+setblock 9 87 17 minecraft:air
+setblock 9 87 16 minecraft:air
+setblock 8 87 17 minecraft:air
+setblock 9 87 18 minecraft:air
