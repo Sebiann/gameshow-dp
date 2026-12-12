@@ -1,3 +1,4 @@
+kill @e[tag=grave_12]
 setblock 9 87 17 minecraft:barrel[facing=down]
 setblock 9 87 16 minecraft:spruce_shelf[facing=north]
 setblock 8 87 17 minecraft:spruce_shelf[facing=west]
