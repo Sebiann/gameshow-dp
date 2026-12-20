@@ -1,4 +1,5 @@
 kill @e[tag=graves]
+kill @e[tag=cushions]
 setblock 7 87 24 minecraft:air
 setblock 7 87 23 minecraft:air
 setblock 6 87 24 minecraft:air
