@@ -1,50 +1,12 @@
-kill @e[tag=graves]
-kill @e[tag=cushions]
-setblock 7 87 24 minecraft:air
-setblock 7 87 23 minecraft:air
-setblock 6 87 24 minecraft:air
-setblock 7 87 25 minecraft:air
-setblock 3 87 28 minecraft:air
-setblock 3 87 27 minecraft:air
-setblock 2 87 28 minecraft:air
-setblock 4 87 28 minecraft:air
-setblock -4 87 30 minecraft:air
-setblock -4 87 29 minecraft:air
-setblock -5 87 30 minecraft:air
-setblock -3 87 30 minecraft:air
-setblock -11 87 28 minecraft:air
-setblock -11 87 27 minecraft:air
-setblock -12 87 28 minecraft:air
-setblock -10 87 28 minecraft:air
-setblock -15 87 24 minecraft:air
-setblock -15 87 23 minecraft:air
-setblock -15 87 25 minecraft:air
-setblock -14 87 24 minecraft:air
-setblock -17 87 17 minecraft:air
-setblock -17 87 16 minecraft:air
-setblock -17 87 18 minecraft:air
-setblock -16 87 17 minecraft:air
-setblock -15 87 10 minecraft:air
-setblock -15 87 9 minecraft:air
-setblock -15 87 11 minecraft:air
-setblock -14 87 10 minecraft:air
-setblock -11 87 6 minecraft:air
-setblock -12 87 6 minecraft:air
-setblock -11 87 7 minecraft:air
-setblock -10 87 6 minecraft:air
-setblock -4 87 4 minecraft:air
-setblock -5 87 4 minecraft:air
-setblock -4 87 5 minecraft:air
-setblock -3 87 4 minecraft:air
-setblock 3 87 6 minecraft:air
-setblock 2 87 6 minecraft:air
-setblock 3 87 7 minecraft:air
-setblock 4 87 6 minecraft:air
-setblock 7 87 10 minecraft:air
-setblock 7 87 9 minecraft:air
-setblock 6 87 10 minecraft:air
-setblock 7 87 11 minecraft:air
-setblock 9 87 17 minecraft:air
-setblock 9 87 16 minecraft:air
-setblock 8 87 17 minecraft:air
-setblock 9 87 18 minecraft:air
+function gameshow:destroy/1
+function gameshow:destroy/2
+function gameshow:destroy/3
+function gameshow:destroy/4
+function gameshow:destroy/5
+function gameshow:destroy/6
+function gameshow:destroy/7
+function gameshow:destroy/8
+function gameshow:destroy/9
+function gameshow:destroy/10
+function gameshow:destroy/11
+function gameshow:destroy/12

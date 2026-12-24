@@ -1,0 +1,1 @@
+function gameshow:spawn_all_podiums
