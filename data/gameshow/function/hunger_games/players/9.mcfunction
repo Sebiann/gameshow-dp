@@ -1,0 +1,4 @@
+function gameshow:hunger_games/spawn_all_podiums
+function gameshow:hunger_games/destroy/12
+function gameshow:hunger_games/destroy/11
+function gameshow:hunger_games/destroy/10

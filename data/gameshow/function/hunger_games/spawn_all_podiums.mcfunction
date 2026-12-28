@@ -1,0 +1,13 @@
+function gameshow:hunger_games/kill_all_podiums
+function gameshow:hunger_games/podiums/podium_1
+function gameshow:hunger_games/podiums/podium_2
+function gameshow:hunger_games/podiums/podium_3
+function gameshow:hunger_games/podiums/podium_4
+function gameshow:hunger_games/podiums/podium_5
+function gameshow:hunger_games/podiums/podium_6
+function gameshow:hunger_games/podiums/podium_7
+function gameshow:hunger_games/podiums/podium_8
+function gameshow:hunger_games/podiums/podium_9
+function gameshow:hunger_games/podiums/podium_10
+function gameshow:hunger_games/podiums/podium_11
+function gameshow:hunger_games/podiums/podium_12

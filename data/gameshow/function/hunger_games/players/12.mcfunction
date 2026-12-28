@@ -1,0 +1,1 @@
+function gameshow:hunger_games/spawn_all_podiums

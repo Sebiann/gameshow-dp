@@ -1,0 +1,12 @@
+function gameshow:hunger_games/destroy/1
+function gameshow:hunger_games/destroy/2
+function gameshow:hunger_games/destroy/3
+function gameshow:hunger_games/destroy/4
+function gameshow:hunger_games/destroy/5
+function gameshow:hunger_games/destroy/6
+function gameshow:hunger_games/destroy/7
+function gameshow:hunger_games/destroy/8
+function gameshow:hunger_games/destroy/9
+function gameshow:hunger_games/destroy/10
+function gameshow:hunger_games/destroy/11
+function gameshow:hunger_games/destroy/12
